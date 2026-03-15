@@ -1,0 +1,5 @@
+D:/Amazon Nova Hackathon/Aamazon-hackathon-PR/Amazon-nova-main/.utmp/RelWithDebInfo/2l2i3o3w/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Amazon Nova Hackathon/Aamazon-hackathon-PR/Amazon-nova-main/.utmp/RelWithDebInfo/2l2i3o3w/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/Amazon Nova Hackathon/Aamazon-hackathon-PR/Amazon-nova-main/.utmp/RelWithDebInfo/2l2i3o3w/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/Amazon Nova Hackathon/Aamazon-hackathon-PR/Amazon-nova-main/.utmp/RelWithDebInfo/2l2i3o3w/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/Amazon Nova Hackathon/Aamazon-hackathon-PR/Amazon-nova-main/.utmp/RelWithDebInfo/2l2i3o3w/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

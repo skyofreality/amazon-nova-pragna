@@ -1,0 +1,10 @@
+# ninja log v5
+117	7705	7930942043985472	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	66284a7659646e44
+67	7729	7930942044024876	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	b48e3c9c76bb84b
+25	8194	7930942046031181	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	e6f80162c496a63e
+145	8203	7930942047036634	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	d12f455fb0e38dc5
+45	8213	7930942048701392	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	40a429c4875dc6ca
+175	8890	7930942055787661	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	e4257b4c6bc78542
+92	9110	7930942058014021	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	92b17f2554f514b0
+2	9588	7930942062769822	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	57bae6ef49132320
+9590	10033	7930942067164485	D:/Amazon Nova Hackathon/Aamazon-hackathon-PR/Amazon-nova-main/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2l2i3o3w/obj/arm64-v8a/libgame.so	2d3f01baabee58b5
